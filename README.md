@@ -1,4 +1,4 @@
-# app
+# go_festa
 
 A new Flutter project.
 
